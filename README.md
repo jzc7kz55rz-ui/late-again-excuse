@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/jzc7kz55rz-ui/late-again-excuse/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/jzc7kz55rz-ui/late-again-excuse/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "Late Again: The One-Line Excuse-Off" bounty. The line: "My smart lock updated overnight and decided my fingerprint was a stranger, so I spent twenty minutes negotiating with my own front door."
+The funniest single excuse for arriving late, written out by a tiny Python program to /output/entry.txt. Entered in make.fun's "Late Again: The One-Line Excuse-Off" bounty.
 
-## Run it
+Run it:
 
 ```sh
 python3 main.py
