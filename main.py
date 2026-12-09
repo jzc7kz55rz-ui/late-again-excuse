@@ -1,7 +1,7 @@
 import os
 
 ENTRY = 'My smart lock updated overnight and decided my fingerprint was a stranger, so I spent twenty minutes negotiating with my own front door.'
-MAX_CHARS = 140  # the gate accepts 1..140 characters
+MAX_CHARS = 140  # the gate accepts 1..140 characters of UTF-8 text in /output/entry.txt
 
 
 def entry_text():
